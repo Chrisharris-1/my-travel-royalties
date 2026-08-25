@@ -1,0 +1,21 @@
+{
+  "_comment": "YOUR OWN real details. This creates a real airline reservation - a fabricated name or passport number breaches airline agency terms. Copy to traveller.json (gitignored) and fill in.",
+  "contact": {
+    "firstName": "",
+    "lastName": "",
+    "email": "",
+    "phoneCountryCode": "1",
+    "phoneNumber": ""
+  },
+  "passenger": {
+    "firstName": "",
+    "lastName": "",
+    "birthday": "",
+    "gender": "M",
+    "nationality": "US",
+    "documentType": "passport",
+    "documentNumber": "",
+    "documentExpiry": "",
+    "documentIssueCountry": "US"
+  }
+}
